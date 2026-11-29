@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Ibu Tercinta 💙</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Latar Belakang Cairan Biru & Putih (Liquid Blobs) -->
+  <div class="liquid-canvas" aria-hidden="true">
+    <div class="liquid-blob blob-blue-1"></div>
+    <div class="liquid-blob blob-blue-2"></div>
+    <div class="liquid-blob blob-white-1"></div>
+    <div class="liquid-blob blob-cyan-1"></div>
+  </div>
+
+  <div id="floating-layer" aria-hidden="true"></div>
+
+  <!-- Layar Amplop Pembuka (Liquid Glass Modal) -->
+  <section class="envelope-overlay" id="envelopeOverlay" aria-label="Amplop surat untuk Ibu">
+    <div class="liquid-glass envelope-card">
+      <div class="glass-shine" aria-hidden="true"></div>
+      <div class="envelope-badge">💌 Surat Kecil Untuk Ibu</div>
+      <div class="envelope-icon" aria-hidden="true">💙</div>
+      <h1>Ada Pesan Dari Hati Untukmu, Bu</h1>
+      <p>Maaf jika selama ini sikapku sering membuat Ibu sedih. Luangkan waktu sebentar untuk membukanya ya, Bu.</p>
+      <button type="button" id="openEnvelopeBtn" class="btn btn-liquid-primary">
+        Buka Surat Untuk Ibu ✨
+      </button>
+    </div>
+  </section>
+
+  <!-- Konten Utama Website -->
+  <main class="page-wrapper is-hidden" id="mainPage">
+    <header class="hero">
+      <div class="liquid-pill hero-tag">Biru Penuh Ketulusan &amp; Putih Penuh Maaf</div>
+      <h1>Untuk Ibu Tercinta</h1>
+      <p class="hero-subtitle">Terima kasih atas cinta, doa, dan kesabaran yang tak pernah habis.</p>
+    </header>
+
+    <!-- Surat Permintaan Maaf -->
+    <article class="liquid-glass letter-card">
+      <div class="glass-shine" aria-hidden="true"></div>
+      <div class="quote-mark" aria-hidden="true">“</div>
+      <div id="letterText" class="letter-body"></div>
+
+      <div class="letter-footer is-hidden" id="letterFooter">
+        <p>Dengan penuh cinta dan penyesalan,</p>
+        <strong>Anakmu yang selalu menyayangimu 💙</strong>
+      </div>
+    </article>
+
+    <!-- Komitmen Perbaikan Diri -->
+    <section class="promises-section is-hidden" id="promisesSection" aria-labelledby="promisesHeading">
+      <h2 id="promisesHeading">Janji Kecilku Untuk Ibu</h2>
+      <div class="promises-grid">
+        <div class="liquid-glass promise-card">
+          <div class="glass-shine" aria-hidden="true"></div>
+          <span class="promise-emoji" aria-hidden="true">👂</span>
+          <h3>Lebih Cepat Mendengar</h3>
+          <p>Tidak lagi menunda atau membantah saat Ibu meminta tolong.</p>
+        </div>
+        <div class="liquid-glass promise-card">
+          <div class="glass-shine" aria-hidden="true"></div>
+          <span class="promise-emoji" aria-hidden="true">🤍</span>
+          <h3>Menjaga Hati Ibu</h3>
+          <p>Berusaha menjaga nada bicara dan sikap agar hati Ibu selalu tenang.</p>
+        </div>
+        <div class="liquid-glass promise-card">
+          <div class="glass-shine" aria-hidden="true"></div>
+          <span class="promise-emoji" aria-hidden="true">🌤️</span>
+          <h3>Membawa Senyum</h3>
+          <p>Berusaha menjadi anak yang lebih berbakti dan membanggakan Ibu.</p>
+        </div>
+      </div>
+
+      <!-- Tombol Interaktif untuk Ibu -->
+      <div class="liquid-glass response-box">
+        <div class="glass-shine" aria-hidden="true"></div>
+        <h2>Bolehkah aku meminta maaf, Bu?</h2>
+        <p class="response-hint">Pilih tombol di bawah ini sebagai pelukan dan doa dari Ibu.</p>
+        <div class="action-buttons">
+          <button type="button" id="forgiveBtn" class="btn btn-liquid-primary">
+            Iya, Ibu Maafkan 💙
+          </button>
+          <button type="button" id="hugBtn" class="btn btn-liquid-glass">
+            Peluk Anakmu 🤗
+          </button>
+          <button type="button" id="replayBtn" class="btn btn-liquid-ghost">
+            Baca Ulang Surat ↻
+          </button>
+        </div>
+        <p id="feedbackMessage" class="feedback-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
